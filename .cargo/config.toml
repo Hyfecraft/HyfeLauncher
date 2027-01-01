@@ -1,0 +1,3 @@
+# El .exe lleva dentro las librerias de Visual C++: funciona en PC recien instalados
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
